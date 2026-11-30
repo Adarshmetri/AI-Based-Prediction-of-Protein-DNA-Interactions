@@ -1,4 +1,4 @@
-# Predicting DNA-binding residues
+# AI-Based Prediction of Protein-DNA Interactions
 
 Which amino acids on a protein contact DNA? This project assigns a binding score to each residue using its sequence neighborhood, solvent accessibility, evolutionary conservation, and position in the folded protein. Curated protein–DNA interface annotations provide the training labels.
 
