@@ -1,0 +1,8 @@
+joblib
+lightgbm==4.6.0
+numpy
+pandas
+parasail==1.3.4
+scikit-learn==1.9.1
+scipy
+threadpoolctl

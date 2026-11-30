@@ -1,0 +1,6 @@
+* text=auto
+*.csv -text
+*.joblib binary
+*.pt binary
+*.pptx binary
+*.zip binary

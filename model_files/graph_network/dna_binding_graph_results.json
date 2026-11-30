@@ -1,0 +1,592 @@
+{
+  "model_file": "dna_binding_graph_network.pt",
+  "model_sha256": "905325378b94d112d1357712bc1a59da178b9d6fb7bb6e7cc6e9ac138a9519c8",
+  "benchmark_sha256": "36630497babc35c2848e0a5e780dd34d6c8188ae11e27014327793efb31aab3a",
+  "benchmark": "same previously evaluated protein-grouped test split",
+  "best_epoch": 3,
+  "validation_selection": {
+    "graph_weight": 0.6,
+    "policies": {
+      "accuracy_first": {
+        "threshold": 0.5270000621976196,
+        "minimum_validation_recall": 0.31983071342200725,
+        "metrics": {
+          "residues": 37448,
+          "true_positives": 1841,
+          "false_positives": 890,
+          "false_negatives": 3121,
+          "true_negatives": 31596,
+          "precision": 0.6741120468692786,
+          "recall": 0.3710197501007658,
+          "f1": 0.4786169244767971,
+          "accuracy": 0.8928914761803034,
+          "balanced_accuracy": 0.6718116665913544,
+          "average_precision": 0.593397393920098,
+          "always_nonbinding_accuracy": 0.8674962614825892
+        }
+      },
+      "higher_recall": {
+        "threshold": 0.37410294230690366,
+        "minimum_validation_recall": 0.5288190245868601,
+        "metrics": {
+          "residues": 37448,
+          "true_positives": 2624,
+          "false_positives": 1923,
+          "false_negatives": 2338,
+          "true_negatives": 30563,
+          "precision": 0.5770837915108863,
+          "recall": 0.5288190245868601,
+          "f1": 0.5518982017036492,
+          "accuracy": 0.886215552232429,
+          "balanced_accuracy": 0.7348121472746527,
+          "average_precision": 0.593397393920098,
+          "always_nonbinding_accuracy": 0.8674962614825892
+        }
+      }
+    }
+  },
+  "validation_comparison": [
+    {
+      "graph_weight": 0.0,
+      "policies": {
+        "accuracy_first": {
+          "threshold": 0.5487875342791813,
+          "minimum_validation_recall": 0.31983071342200725,
+          "metrics": {
+            "residues": 37448,
+            "true_positives": 1587,
+            "false_positives": 770,
+            "false_negatives": 3375,
+            "true_negatives": 31716,
+            "precision": 0.6733135341535851,
+            "recall": 0.31983071342200725,
+            "f1": 0.43366580133898075,
+            "accuracy": 0.8893131809442427,
+            "balanced_accuracy": 0.648064097707125,
+            "average_precision": 0.5504764576364062,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        },
+        "higher_recall": {
+          "threshold": 0.31513682846752855,
+          "minimum_validation_recall": 0.5288190245868601,
+          "metrics": {
+            "residues": 37448,
+            "true_positives": 2624,
+            "false_positives": 2386,
+            "false_negatives": 2338,
+            "true_negatives": 30100,
+            "precision": 0.52375249500998,
+            "recall": 0.5288190245868601,
+            "f1": 0.5262735659847573,
+            "accuracy": 0.8738517410809656,
+            "balanced_accuracy": 0.727686000626866,
+            "average_precision": 0.5504764576364062,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        }
+      }
+    },
+    {
+      "graph_weight": 0.2,
+      "policies": {
+        "accuracy_first": {
+          "threshold": 0.5359598871497997,
+          "minimum_validation_recall": 0.31983071342200725,
+          "metrics": {
+            "residues": 37448,
+            "true_positives": 1663,
+            "false_positives": 770,
+            "false_negatives": 3299,
+            "true_negatives": 31716,
+            "precision": 0.6835182901767365,
+            "recall": 0.33514711809754133,
+            "f1": 0.449763353617309,
+            "accuracy": 0.8913426618243965,
+            "balanced_accuracy": 0.6557223000448921,
+            "average_precision": 0.5748536620101731,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        },
+        "higher_recall": {
+          "threshold": 0.3302243543007083,
+          "minimum_validation_recall": 0.5288190245868601,
+          "metrics": {
+            "residues": 37448,
+            "true_positives": 2626,
+            "false_positives": 2205,
+            "false_negatives": 2336,
+            "true_negatives": 30281,
+            "precision": 0.5435727592630926,
+            "recall": 0.5292220878677952,
+            "f1": 0.5363014398039416,
+            "accuracy": 0.8787385174108097,
+            "balanced_accuracy": 0.7306733476955181,
+            "average_precision": 0.5748536620101731,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        }
+      }
+    },
+    {
+      "graph_weight": 0.4,
+      "policies": {
+        "accuracy_first": {
+          "threshold": 0.5064997360615439,
+          "minimum_validation_recall": 0.31983071342200725,
+          "metrics": {
+            "residues": 37448,
+            "true_positives": 1844,
+            "false_positives": 894,
+            "false_negatives": 3118,
+            "true_negatives": 31592,
+            "precision": 0.6734842951059167,
+            "recall": 0.37162434502216846,
+            "f1": 0.478961038961039,
+            "accuracy": 0.8928647724845119,
+            "balanced_accuracy": 0.6720523990702174,
+            "average_precision": 0.5888159888198716,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        },
+        "higher_recall": {
+          "threshold": 0.352373717675207,
+          "minimum_validation_recall": 0.5288190245868601,
+          "metrics": {
+            "residues": 37448,
+            "true_positives": 2624,
+            "false_positives": 2005,
+            "false_negatives": 2338,
+            "true_negatives": 30481,
+            "precision": 0.5668610931086627,
+            "recall": 0.5288190245868601,
+            "f1": 0.5471796475862788,
+            "accuracy": 0.8840258491775261,
+            "balanced_accuracy": 0.733550065146967,
+            "average_precision": 0.5888159888198716,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        }
+      }
+    },
+    {
+      "graph_weight": 0.6,
+      "policies": {
+        "accuracy_first": {
+          "threshold": 0.5270000621976196,
+          "minimum_validation_recall": 0.31983071342200725,
+          "metrics": {
+            "residues": 37448,
+            "true_positives": 1841,
+            "false_positives": 890,
+            "false_negatives": 3121,
+            "true_negatives": 31596,
+            "precision": 0.6741120468692786,
+            "recall": 0.3710197501007658,
+            "f1": 0.4786169244767971,
+            "accuracy": 0.8928914761803034,
+            "balanced_accuracy": 0.6718116665913544,
+            "average_precision": 0.593397393920098,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        },
+        "higher_recall": {
+          "threshold": 0.37410294230690366,
+          "minimum_validation_recall": 0.5288190245868601,
+          "metrics": {
+            "residues": 37448,
+            "true_positives": 2624,
+            "false_positives": 1923,
+            "false_negatives": 2338,
+            "true_negatives": 30563,
+            "precision": 0.5770837915108863,
+            "recall": 0.5288190245868601,
+            "f1": 0.5518982017036492,
+            "accuracy": 0.886215552232429,
+            "balanced_accuracy": 0.7348121472746527,
+            "average_precision": 0.593397393920098,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        }
+      }
+    },
+    {
+      "graph_weight": 0.8,
+      "policies": {
+        "accuracy_first": {
+          "threshold": 0.5591818199455358,
+          "minimum_validation_recall": 0.31983071342200725,
+          "metrics": {
+            "residues": 37448,
+            "true_positives": 1835,
+            "false_positives": 908,
+            "false_negatives": 3127,
+            "true_negatives": 31578,
+            "precision": 0.6689755741888443,
+            "recall": 0.3698105602579605,
+            "f1": 0.4763140817650876,
+            "accuracy": 0.8922505874813074,
+            "balanced_accuracy": 0.6709300292516792,
+            "average_precision": 0.5895749328526537,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        },
+        "higher_recall": {
+          "threshold": 0.38484280909150204,
+          "minimum_validation_recall": 0.5288190245868601,
+          "metrics": {
+            "residues": 37448,
+            "true_positives": 2624,
+            "false_positives": 2004,
+            "false_negatives": 2338,
+            "true_negatives": 30482,
+            "precision": 0.5669835782195333,
+            "recall": 0.5288190245868601,
+            "f1": 0.5472367049009385,
+            "accuracy": 0.8840525528733176,
+            "balanced_accuracy": 0.7335654563924265,
+            "average_precision": 0.5895749328526537,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        }
+      }
+    },
+    {
+      "graph_weight": 1.0,
+      "policies": {
+        "accuracy_first": {
+          "threshold": 0.6262061595916748,
+          "minimum_validation_recall": 0.31983071342200725,
+          "metrics": {
+            "residues": 37448,
+            "true_positives": 1671,
+            "false_positives": 761,
+            "false_negatives": 3291,
+            "true_negatives": 31725,
+            "precision": 0.6870888157894737,
+            "recall": 0.33675937122128174,
+            "f1": 0.45198809845820936,
+            "accuracy": 0.8917966246528519,
+            "balanced_accuracy": 0.6566669478158985,
+            "average_precision": 0.5764102926697269,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        },
+        "higher_recall": {
+          "threshold": 0.3988838195800781,
+          "minimum_validation_recall": 0.5288190245868601,
+          "metrics": {
+            "residues": 37448,
+            "true_positives": 2624,
+            "false_positives": 2070,
+            "false_negatives": 2338,
+            "true_negatives": 30416,
+            "precision": 0.5590115040477205,
+            "recall": 0.5288190245868601,
+            "f1": 0.5434962717481359,
+            "accuracy": 0.8822901089510788,
+            "balanced_accuracy": 0.7325496341920941,
+            "average_precision": 0.5764102926697269,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        }
+      }
+    }
+  ],
+  "test": {
+    "graph_network": {
+      "graph_weight": 1.0,
+      "policies": {
+        "accuracy_first": {
+          "threshold": 0.6262061595916748,
+          "metrics": {
+            "all": {
+              "residues": 37741,
+              "true_positives": 1871,
+              "false_positives": 806,
+              "false_negatives": 3111,
+              "true_negatives": 31953,
+              "precision": 0.6989166977960404,
+              "recall": 0.3755519871537535,
+              "f1": 0.48857553205379295,
+              "accuracy": 0.8962136668344771,
+              "balanced_accuracy": 0.6754740307574989,
+              "average_precision": 0.6070183669460743,
+              "always_nonbinding_accuracy": 0.8679950186799502
+            },
+            "dsDNA": {
+              "residues": 26656,
+              "true_positives": 1592,
+              "false_positives": 491,
+              "false_negatives": 2362,
+              "true_negatives": 22211,
+              "precision": 0.7642822851656265,
+              "recall": 0.4026302478502782,
+              "f1": 0.5274142786152062,
+              "accuracy": 0.8929696878751501,
+              "balanced_accuracy": 0.6905010987291211,
+              "average_precision": 0.6798758287206708,
+              "always_nonbinding_accuracy": 0.8516656662665066
+            },
+            "ssDNA": {
+              "residues": 11085,
+              "true_positives": 279,
+              "false_positives": 315,
+              "false_negatives": 749,
+              "true_negatives": 9742,
+              "precision": 0.4696969696969697,
+              "recall": 0.2714007782101167,
+              "f1": 0.344019728729963,
+              "accuracy": 0.9040144339197114,
+              "balanced_accuracy": 0.6200396552878167,
+              "average_precision": 0.3586862430246189,
+              "always_nonbinding_accuracy": 0.9072620658547587
+            }
+          }
+        },
+        "higher_recall": {
+          "threshold": 0.3988838195800781,
+          "metrics": {
+            "all": {
+              "residues": 37741,
+              "true_positives": 2794,
+              "false_positives": 2054,
+              "false_negatives": 2188,
+              "true_negatives": 30705,
+              "precision": 0.5763201320132013,
+              "recall": 0.5608189482135688,
+              "f1": 0.5684638860630722,
+              "accuracy": 0.8876023422802788,
+              "balanced_accuracy": 0.749059310792886,
+              "average_precision": 0.6070183669460743,
+              "always_nonbinding_accuracy": 0.8679950186799502
+            },
+            "dsDNA": {
+              "residues": 26656,
+              "true_positives": 2319,
+              "false_positives": 1243,
+              "false_negatives": 1635,
+              "true_negatives": 21459,
+              "precision": 0.6510387422796182,
+              "recall": 0.58649468892261,
+              "f1": 0.6170835550824907,
+              "accuracy": 0.89203181272509,
+              "balanced_accuracy": 0.7658709018571292,
+              "average_precision": 0.6798758287206708,
+              "always_nonbinding_accuracy": 0.8516656662665066
+            },
+            "ssDNA": {
+              "residues": 11085,
+              "true_positives": 475,
+              "false_positives": 811,
+              "false_negatives": 553,
+              "true_negatives": 9246,
+              "precision": 0.3693623639191291,
+              "recall": 0.46206225680933855,
+              "f1": 0.4105445116681072,
+              "accuracy": 0.8769508344609833,
+              "balanced_accuracy": 0.6907109534021834,
+              "average_precision": 0.3586862430246189,
+              "always_nonbinding_accuracy": 0.9072620658547587
+            }
+          }
+        }
+      }
+    },
+    "validation_selected": {
+      "graph_weight": 0.6,
+      "policies": {
+        "accuracy_first": {
+          "threshold": 0.5270000621976196,
+          "metrics": {
+            "all": {
+              "residues": 37741,
+              "true_positives": 2110,
+              "false_positives": 885,
+              "false_negatives": 2872,
+              "true_negatives": 31874,
+              "precision": 0.7045075125208681,
+              "recall": 0.42352468887996786,
+              "f1": 0.5290209351886674,
+              "accuracy": 0.900453088153467,
+              "balanced_accuracy": 0.6982546061085331,
+              "average_precision": 0.6328603912550069,
+              "always_nonbinding_accuracy": 0.8679950186799502
+            },
+            "dsDNA": {
+              "residues": 26656,
+              "true_positives": 1805,
+              "false_positives": 539,
+              "false_negatives": 2149,
+              "true_negatives": 22163,
+              "precision": 0.7700511945392492,
+              "recall": 0.45649974709155283,
+              "f1": 0.5731978405843124,
+              "accuracy": 0.8991596638655462,
+              "balanced_accuracy": 0.7163786727705144,
+              "average_precision": 0.7083200509032933,
+              "always_nonbinding_accuracy": 0.8516656662665066
+            },
+            "ssDNA": {
+              "residues": 11085,
+              "true_positives": 305,
+              "false_positives": 346,
+              "false_negatives": 723,
+              "true_negatives": 9711,
+              "precision": 0.4685099846390169,
+              "recall": 0.29669260700389105,
+              "f1": 0.3633114949374628,
+              "accuracy": 0.9035633739287325,
+              "balanced_accuracy": 0.631144354610626,
+              "average_precision": 0.3676300857188302,
+              "always_nonbinding_accuracy": 0.9072620658547587
+            }
+          }
+        },
+        "higher_recall": {
+          "threshold": 0.37410294230690366,
+          "metrics": {
+            "all": {
+              "residues": 37741,
+              "true_positives": 2879,
+              "false_positives": 1910,
+              "false_negatives": 2103,
+              "true_negatives": 30849,
+              "precision": 0.6011693464188765,
+              "recall": 0.5778803693295865,
+              "f1": 0.5892948521133968,
+              "accuracy": 0.8936700140430831,
+              "balanced_accuracy": 0.7597878906387241,
+              "average_precision": 0.6328603912550069,
+              "always_nonbinding_accuracy": 0.8679950186799502
+            },
+            "dsDNA": {
+              "residues": 26656,
+              "true_positives": 2412,
+              "false_positives": 1166,
+              "false_negatives": 1542,
+              "true_negatives": 21536,
+              "precision": 0.6741196198993852,
+              "recall": 0.6100151745068285,
+              "f1": 0.6404673393520978,
+              "accuracy": 0.8984093637454982,
+              "balanced_accuracy": 0.7793270304742759,
+              "average_precision": 0.7083200509032933,
+              "always_nonbinding_accuracy": 0.8516656662665066
+            },
+            "ssDNA": {
+              "residues": 11085,
+              "true_positives": 467,
+              "false_positives": 744,
+              "false_negatives": 561,
+              "true_negatives": 9313,
+              "precision": 0.3856317093311313,
+              "recall": 0.45428015564202334,
+              "f1": 0.4171505136221528,
+              "accuracy": 0.8822733423545331,
+              "balanced_accuracy": 0.6901509160431455,
+              "average_precision": 0.3676300857188302,
+              "always_nonbinding_accuracy": 0.9072620658547587
+            }
+          }
+        }
+      }
+    }
+  },
+  "previous_lightgbm_test": {
+    "accuracy_first": {
+      "threshold": 0.5487875342791813,
+      "metrics": {
+        "all": {
+          "residues": 37741,
+          "true_positives": 1907,
+          "false_positives": 755,
+          "false_negatives": 3075,
+          "true_negatives": 32004,
+          "precision": 0.7163786626596544,
+          "recall": 0.38277800080289043,
+          "f1": 0.4989534275248561,
+          "accuracy": 0.8985188521766779,
+          "balanced_accuracy": 0.6798654496215069,
+          "average_precision": 0.6046632903238063,
+          "always_nonbinding_accuracy": 0.8679950186799502
+        },
+        "dsDNA": {
+          "residues": 26656,
+          "true_positives": 1684,
+          "false_positives": 462,
+          "false_negatives": 2270,
+          "true_negatives": 22240,
+          "precision": 0.7847157502329916,
+          "recall": 0.42589782498735457,
+          "f1": 0.5521311475409836,
+          "accuracy": 0.8975090036014406,
+          "balanced_accuracy": 0.7027735975434526,
+          "average_precision": 0.6835153964415017,
+          "always_nonbinding_accuracy": 0.8516656662665066
+        },
+        "ssDNA": {
+          "residues": 11085,
+          "true_positives": 223,
+          "false_positives": 293,
+          "false_negatives": 805,
+          "true_negatives": 9764,
+          "precision": 0.4321705426356589,
+          "recall": 0.2169260700389105,
+          "f1": 0.28886010362694303,
+          "accuracy": 0.9009472259810555,
+          "balanced_accuracy": 0.5938960667386558,
+          "average_precision": 0.3285144132547955,
+          "always_nonbinding_accuracy": 0.9072620658547587
+        }
+      }
+    },
+    "higher_recall": {
+      "threshold": 0.31513682846752855,
+      "metrics": {
+        "all": {
+          "residues": 37741,
+          "true_positives": 2964,
+          "false_positives": 2430,
+          "false_negatives": 2018,
+          "true_negatives": 30329,
+          "precision": 0.5494994438264739,
+          "recall": 0.5949417904456041,
+          "f1": 0.5713184271395528,
+          "accuracy": 0.8821440873320792,
+          "balanced_accuracy": 0.7603818509906827,
+          "average_precision": 0.6046632903238063,
+          "always_nonbinding_accuracy": 0.8679950186799502
+        },
+        "dsDNA": {
+          "residues": 26656,
+          "true_positives": 2515,
+          "false_positives": 1540,
+          "false_negatives": 1439,
+          "true_negatives": 21162,
+          "precision": 0.6202219482120839,
+          "recall": 0.6360647445624684,
+          "f1": 0.6280434511174928,
+          "accuracy": 0.8882427971188476,
+          "balanced_accuracy": 0.7841146557804854,
+          "average_precision": 0.6835153964415017,
+          "always_nonbinding_accuracy": 0.8516656662665066
+        },
+        "ssDNA": {
+          "residues": 11085,
+          "true_positives": 449,
+          "false_positives": 890,
+          "false_negatives": 579,
+          "true_negatives": 9167,
+          "precision": 0.33532486930545186,
+          "recall": 0.4367704280155642,
+          "f1": 0.37938318546683564,
+          "accuracy": 0.8674785746504285,
+          "balanced_accuracy": 0.6741374263971627,
+          "average_precision": 0.3285144132547955,
+          "always_nonbinding_accuracy": 0.9072620658547587
+        }
+      }
+    }
+  }
+}

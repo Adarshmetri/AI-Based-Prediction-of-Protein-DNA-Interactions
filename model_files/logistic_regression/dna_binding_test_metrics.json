@@ -1,0 +1,58 @@
+{
+  "split": "test",
+  "model_file": "dna_binding_selected_model.joblib",
+  "model_sha256": "79f2d126cfcc66404617e7f81780c7dd9632a86acbcbd7472424f9f345058dea",
+  "threshold_file": "dna_binding_threshold.json",
+  "threshold": 0.6465336680412292,
+  "prediction_rule": "binds_dna = 1 when score >= threshold",
+  "metrics": {
+    "all": {
+      "residues": 37741,
+      "true_positives": 2818,
+      "false_positives": 4688,
+      "false_negatives": 2164,
+      "true_negatives": 28071,
+      "precision": 0.3754329869437783,
+      "recall": 0.5656362906463268,
+      "f1": 0.4513132607303011,
+      "protein_chains": 163,
+      "pdb_structures": 145,
+      "accuracy": 0.818446782014255,
+      "balanced_accuracy": 0.7112652896193874,
+      "always_nonbinding_accuracy": 0.8679950186799502,
+      "average_precision": 0.41336145174446126
+    },
+    "dsDNA": {
+      "residues": 26656,
+      "true_positives": 2328,
+      "false_positives": 3059,
+      "false_negatives": 1626,
+      "true_negatives": 19643,
+      "precision": 0.43215147577501395,
+      "recall": 0.5887708649468892,
+      "f1": 0.4984477036719837,
+      "protein_chains": 123,
+      "pdb_structures": 109,
+      "accuracy": 0.8242421968787516,
+      "balanced_accuracy": 0.7270125137878662,
+      "always_nonbinding_accuracy": 0.8516656662665066,
+      "average_precision": 0.486117984787238
+    },
+    "ssDNA": {
+      "residues": 11085,
+      "true_positives": 490,
+      "false_positives": 1629,
+      "false_negatives": 538,
+      "true_negatives": 8428,
+      "precision": 0.23124115148655025,
+      "recall": 0.4766536964980545,
+      "f1": 0.3114076898633619,
+      "protein_chains": 40,
+      "pdb_structures": 36,
+      "accuracy": 0.804510599909788,
+      "balanced_accuracy": 0.6573384819370057,
+      "always_nonbinding_accuracy": 0.9072620658547587,
+      "average_precision": 0.21604995253427028
+    }
+  }
+}

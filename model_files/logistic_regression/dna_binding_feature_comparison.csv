@@ -1,0 +1,9 @@
+feature_groups,accessibility,encoded_columns,validation_ap,dsdna_validation_ap,ssdna_validation_ap,selected
+sequence+accessibility+conservation+structure,drop_correlated_sidechain,251,0.393720616,0.434555288,0.273810181,1
+sequence+accessibility+conservation+structure,full,254,0.393366227,0.434781768,0.272168154,0
+sequence+accessibility+conservation,drop_correlated_sidechain,240,0.382022369,0.421755974,0.265726695,0
+sequence+accessibility+conservation,full,243,0.381905973,0.422052332,0.264526527,0
+sequence+accessibility+structure,drop_correlated_sidechain,249,0.308080865,0.354437283,0.184177271,0
+sequence+accessibility+structure,full,252,0.307929169,0.354628962,0.182766864,0
+sequence+accessibility,drop_correlated_sidechain,238,0.293565132,0.338761171,0.174907958,0
+sequence+accessibility,full,241,0.293071128,0.338320954,0.173803203,0

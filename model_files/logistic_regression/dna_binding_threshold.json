@@ -1,0 +1,51 @@
+{
+  "model_file": "dna_binding_selected_model.joblib",
+  "model_sha256": "79f2d126cfcc66404617e7f81780c7dd9632a86acbcbd7472424f9f345058dea",
+  "selection_split": "validation",
+  "selection_objective": "maximize residue-level F1; highest cutoff for an exact tie",
+  "prediction_rule": "binds_dna = 1 when score >= threshold",
+  "threshold": 0.6465336680412292,
+  "validation_average_precision": 0.39372061551923593,
+  "validation": {
+    "all": {
+      "residues": 37448,
+      "true_positives": 2623,
+      "false_positives": 4354,
+      "false_negatives": 2339,
+      "true_negatives": 28132,
+      "precision": 0.3759495485165544,
+      "recall": 0.5286174929463926,
+      "f1": 0.43940028478096993
+    },
+    "dsDNA": {
+      "residues": 26690,
+      "true_positives": 2118,
+      "false_positives": 2949,
+      "false_negatives": 1824,
+      "true_negatives": 19799,
+      "precision": 0.41799881586737714,
+      "recall": 0.5372907153729072,
+      "f1": 0.4701964701964702
+    },
+    "ssDNA": {
+      "residues": 10758,
+      "true_positives": 505,
+      "false_positives": 1405,
+      "false_negatives": 515,
+      "true_negatives": 8333,
+      "precision": 0.2643979057591623,
+      "recall": 0.4950980392156863,
+      "f1": 0.3447098976109215
+    }
+  },
+  "validation_at_0_5": {
+    "residues": 37448,
+    "true_positives": 3481,
+    "false_positives": 8622,
+    "false_negatives": 1481,
+    "true_negatives": 23864,
+    "precision": 0.28761464099809964,
+    "recall": 0.7015316404675535,
+    "f1": 0.40796952827424554
+  }
+}

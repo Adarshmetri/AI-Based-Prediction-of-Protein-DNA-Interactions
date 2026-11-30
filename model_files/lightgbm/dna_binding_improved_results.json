@@ -1,0 +1,360 @@
+{
+  "selected_model": "lightgbm_context_31",
+  "selection_split": "validation",
+  "selection_rule": "highest accuracy at or above the earlier validation recall",
+  "model_file": "dna_binding_improved_model.joblib",
+  "model_sha256": "e951cbd764ba0b0fe4c6a637384643ca1d0a4b815bacd9f09e42dc83acfd12bb",
+  "validation_comparison": [
+    {
+      "model": "histogram_gradient_boosting",
+      "policies": {
+        "matched_recall": {
+          "minimum_validation_recall": 0.5286174929463926,
+          "threshold": 0.23988883296570793,
+          "validation": {
+            "residues": 37448,
+            "true_positives": 2623,
+            "false_positives": 3667,
+            "false_negatives": 2339,
+            "true_negatives": 28819,
+            "precision": 0.4170111287758347,
+            "recall": 0.5286174929463926,
+            "f1": 0.466228226093139,
+            "accuracy": 0.8396176030762658,
+            "balanced_accuracy": 0.707869049372907,
+            "average_precision": 0.4473138551672709,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        },
+        "accuracy_first": {
+          "minimum_validation_recall": 0.2,
+          "threshold": 0.5319448040834157,
+          "validation": {
+            "residues": 37448,
+            "true_positives": 1019,
+            "false_positives": 584,
+            "false_negatives": 3943,
+            "true_negatives": 31902,
+            "precision": 0.6356830941983781,
+            "recall": 0.20536074163643692,
+            "f1": 0.3104341203351104,
+            "accuracy": 0.8791123691518906,
+            "balanced_accuracy": 0.5936918834698222,
+            "average_precision": 0.4473138551672709,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        }
+      }
+    },
+    {
+      "model": "lightgbm_raw",
+      "policies": {
+        "matched_recall": {
+          "minimum_validation_recall": 0.5286174929463926,
+          "threshold": 0.24695249017214965,
+          "validation": {
+            "residues": 37448,
+            "true_positives": 2623,
+            "false_positives": 3489,
+            "false_negatives": 2339,
+            "true_negatives": 28997,
+            "precision": 0.42915575916230364,
+            "recall": 0.5286174929463926,
+            "f1": 0.4737222322557342,
+            "accuracy": 0.8443708609271523,
+            "balanced_accuracy": 0.7106086910647127,
+            "average_precision": 0.4559926894652064,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        },
+        "accuracy_first": {
+          "minimum_validation_recall": 0.2,
+          "threshold": 0.49992784347785607,
+          "validation": {
+            "residues": 37448,
+            "true_positives": 1189,
+            "false_positives": 719,
+            "false_negatives": 3773,
+            "true_negatives": 31767,
+            "precision": 0.6231656184486373,
+            "recall": 0.239621120515921,
+            "f1": 0.3461426491994178,
+            "accuracy": 0.880046998504593,
+            "balanced_accuracy": 0.6087442547725206,
+            "average_precision": 0.4559926894652064,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        }
+      }
+    },
+    {
+      "model": "lightgbm_context_31",
+      "policies": {
+        "matched_recall": {
+          "minimum_validation_recall": 0.5286174929463926,
+          "threshold": 0.288025790113754,
+          "validation": {
+            "residues": 37448,
+            "true_positives": 2624,
+            "false_positives": 2841,
+            "false_negatives": 2338,
+            "true_negatives": 29645,
+            "precision": 0.4801463860933211,
+            "recall": 0.5288190245868601,
+            "f1": 0.50330871775199,
+            "accuracy": 0.8617015594958343,
+            "balanced_accuracy": 0.720682983942756,
+            "average_precision": 0.5165829730730375,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        },
+        "accuracy_first": {
+          "minimum_validation_recall": 0.2,
+          "threshold": 0.5385453889017762,
+          "validation": {
+            "residues": 37448,
+            "true_positives": 1447,
+            "false_positives": 823,
+            "false_negatives": 3515,
+            "true_negatives": 31663,
+            "precision": 0.6374449339207049,
+            "recall": 0.2916162837565498,
+            "f1": 0.4001659292035398,
+            "accuracy": 0.8841593676564836,
+            "balanced_accuracy": 0.6331411468650384,
+            "average_precision": 0.5165829730730375,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        }
+      }
+    },
+    {
+      "model": "lightgbm_context_63",
+      "policies": {
+        "matched_recall": {
+          "minimum_validation_recall": 0.5286174929463926,
+          "threshold": 0.28689126963350287,
+          "validation": {
+            "residues": 37448,
+            "true_positives": 2624,
+            "false_positives": 2875,
+            "false_negatives": 2338,
+            "true_negatives": 29611,
+            "precision": 0.4771776686670304,
+            "recall": 0.5288190245868601,
+            "f1": 0.5016728802217761,
+            "accuracy": 0.8607936338389233,
+            "balanced_accuracy": 0.7201596815971301,
+            "average_precision": 0.5131151226698164,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        },
+        "accuracy_first": {
+          "minimum_validation_recall": 0.2,
+          "threshold": 0.5703449008342242,
+          "validation": {
+            "residues": 37448,
+            "true_positives": 1283,
+            "false_positives": 656,
+            "false_negatives": 3679,
+            "true_negatives": 31830,
+            "precision": 0.6616812790097989,
+            "recall": 0.25856509471987105,
+            "f1": 0.3718301695406463,
+            "accuracy": 0.8842394787438581,
+            "balanced_accuracy": 0.6191858903384494,
+            "average_precision": 0.5131151226698164,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        }
+      }
+    },
+    {
+      "model": "lightgbm_context_ensemble",
+      "policies": {
+        "matched_recall": {
+          "minimum_validation_recall": 0.5286174929463926,
+          "threshold": 0.28733065597148943,
+          "validation": {
+            "residues": 37448,
+            "true_positives": 2623,
+            "false_positives": 2861,
+            "false_negatives": 2339,
+            "true_negatives": 29625,
+            "precision": 0.47830051057622175,
+            "recall": 0.5286174929463926,
+            "f1": 0.5022017997319548,
+            "accuracy": 0.8611407818842127,
+            "balanced_accuracy": 0.7202743932133305,
+            "average_precision": 0.5168210075239443,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        },
+        "accuracy_first": {
+          "minimum_validation_recall": 0.2,
+          "threshold": 0.5680893717644716,
+          "validation": {
+            "residues": 37448,
+            "true_positives": 1298,
+            "false_positives": 666,
+            "false_negatives": 3664,
+            "true_negatives": 31820,
+            "precision": 0.6608961303462322,
+            "recall": 0.26158806932688433,
+            "f1": 0.374819520646838,
+            "accuracy": 0.8843729972228156,
+            "balanced_accuracy": 0.6205434651873601,
+            "average_precision": 0.5168210075239443,
+            "always_nonbinding_accuracy": 0.8674962614825892
+          }
+        }
+      }
+    }
+  ],
+  "test": {
+    "matched_recall": {
+      "threshold": 0.288025790113754,
+      "metrics": {
+        "all": {
+          "residues": 37741,
+          "true_positives": 2911,
+          "false_positives": 2713,
+          "false_negatives": 2071,
+          "true_negatives": 30046,
+          "precision": 0.5176031294452347,
+          "recall": 0.5843034925732637,
+          "f1": 0.5489345653403733,
+          "accuracy": 0.8732413025622002,
+          "balanced_accuracy": 0.7507432783846812,
+          "average_precision": 0.5813325954231238,
+          "always_nonbinding_accuracy": 0.8679950186799502
+        },
+        "dsDNA": {
+          "residues": 26656,
+          "true_positives": 2483,
+          "false_positives": 1794,
+          "false_negatives": 1471,
+          "true_negatives": 20908,
+          "precision": 0.5805471124620061,
+          "recall": 0.6279716742539201,
+          "f1": 0.6033288786295712,
+          "accuracy": 0.8775135054021609,
+          "balanced_accuracy": 0.7744738998527111,
+          "average_precision": 0.6540197878220441,
+          "always_nonbinding_accuracy": 0.8516656662665066
+        },
+        "ssDNA": {
+          "residues": 11085,
+          "true_positives": 428,
+          "false_positives": 919,
+          "false_negatives": 600,
+          "true_negatives": 9138,
+          "precision": 0.317743132887899,
+          "recall": 0.4163424124513619,
+          "f1": 0.3604210526315789,
+          "accuracy": 0.8629679747406405,
+          "balanced_accuracy": 0.6624816367715693,
+          "average_precision": 0.3180798253937565,
+          "always_nonbinding_accuracy": 0.9072620658547587
+        }
+      }
+    },
+    "accuracy_first": {
+      "threshold": 0.5385453889017762,
+      "metrics": {
+        "all": {
+          "residues": 37741,
+          "true_positives": 1660,
+          "false_positives": 661,
+          "false_negatives": 3322,
+          "true_negatives": 32098,
+          "precision": 0.7152089616544592,
+          "recall": 0.3331995182657567,
+          "f1": 0.45460769546761604,
+          "accuracy": 0.8944649055403937,
+          "balanced_accuracy": 0.6565109285824953,
+          "average_precision": 0.5813325954231238,
+          "always_nonbinding_accuracy": 0.8679950186799502
+        },
+        "dsDNA": {
+          "residues": 26656,
+          "true_positives": 1471,
+          "false_positives": 440,
+          "false_negatives": 2483,
+          "true_negatives": 22262,
+          "precision": 0.7697540554683412,
+          "recall": 0.3720283257460799,
+          "f1": 0.501619778346121,
+          "accuracy": 0.890343637454982,
+          "balanced_accuracy": 0.6763233867299688,
+          "average_precision": 0.6540197878220441,
+          "always_nonbinding_accuracy": 0.8516656662665066
+        },
+        "ssDNA": {
+          "residues": 11085,
+          "true_positives": 189,
+          "false_positives": 221,
+          "false_negatives": 839,
+          "true_negatives": 9836,
+          "precision": 0.4609756097560976,
+          "recall": 0.18385214007782102,
+          "f1": 0.26286509040333794,
+          "accuracy": 0.9043752819124944,
+          "balanced_accuracy": 0.5809386980591948,
+          "average_precision": 0.3180798253937565,
+          "always_nonbinding_accuracy": 0.9072620658547587
+        }
+      }
+    }
+  },
+  "earlier_logistic_test": {
+    "all": {
+      "residues": 37741,
+      "true_positives": 2818,
+      "false_positives": 4688,
+      "false_negatives": 2164,
+      "true_negatives": 28071,
+      "precision": 0.3754329869437783,
+      "recall": 0.5656362906463268,
+      "f1": 0.4513132607303011,
+      "protein_chains": 163,
+      "pdb_structures": 145,
+      "accuracy": 0.818446782014255,
+      "balanced_accuracy": 0.7112652896193874,
+      "always_nonbinding_accuracy": 0.8679950186799502,
+      "average_precision": 0.41336145174446126
+    },
+    "dsDNA": {
+      "residues": 26656,
+      "true_positives": 2328,
+      "false_positives": 3059,
+      "false_negatives": 1626,
+      "true_negatives": 19643,
+      "precision": 0.43215147577501395,
+      "recall": 0.5887708649468892,
+      "f1": 0.4984477036719837,
+      "protein_chains": 123,
+      "pdb_structures": 109,
+      "accuracy": 0.8242421968787516,
+      "balanced_accuracy": 0.7270125137878662,
+      "always_nonbinding_accuracy": 0.8516656662665066,
+      "average_precision": 0.486117984787238
+    },
+    "ssDNA": {
+      "residues": 11085,
+      "true_positives": 490,
+      "false_positives": 1629,
+      "false_negatives": 538,
+      "true_negatives": 8428,
+      "precision": 0.23124115148655025,
+      "recall": 0.4766536964980545,
+      "f1": 0.3114076898633619,
+      "protein_chains": 40,
+      "pdb_structures": 36,
+      "accuracy": 0.804510599909788,
+      "balanced_accuracy": 0.6573384819370057,
+      "always_nonbinding_accuracy": 0.9072620658547587,
+      "average_precision": 0.21604995253427028
+    }
+  }
+}
